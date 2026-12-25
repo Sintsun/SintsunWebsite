@@ -1,8 +1,12 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
 
+// GitHub Pages serves the repository root, so the build writes index.html,
+// assets/ and images/ there. The page source lives in src/.
 export default defineConfig({
+  root: 'src',
   base: './',
-  plugins: [react(), tailwindcss()],
+  publicDir: '../public',
+  plugins: [react()],
+  build: { outDir: '..', emptyOutDir: false },
 })

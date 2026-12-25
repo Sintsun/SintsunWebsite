@@ -10,14 +10,8 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
-    "@tailwindcss/vite": "latest",
-    "daisyui": "latest",
-    "lucide-react": "^0.468.0",
     "react": "latest",
     "react-dom": "latest",
-    "tailwindcss": "latest",
     "vite": "latest"
-  },
-  "devDependencies": {}
+  }
 }
-
